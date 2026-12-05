@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Briefcase, Building, Github, Linkedin, Mail, MapPin, Phone, ShieldCheck } from 'lucide-vue-next'
+import { Briefcase, Building, Mail, MapPin, Phone, ShieldCheck } from '@lucide/vue'
 import { useI18n } from '#imports'
 import { config } from '@/config'
 import CardComponent from '../Cards/ContactCard.vue'
@@ -78,7 +78,7 @@ const { slideUp, delayed } = useAnimationConfig()
         target="_blank"
         aria-label="LinkedIn"
       >
-        <Linkedin class="size-6" />
+        <UIcon name="i-simple-icons-linkedin" class="size-6" />
         <span>Jan Madeyski</span>
       </HoverLink>
       <HoverLink
@@ -86,7 +86,7 @@ const { slideUp, delayed } = useAnimationConfig()
         target="_blank"
         aria-label="GitHub"
       >
-        <Github class="size-6" />
+        <UIcon name="i-simple-icons-github" class="size-6" />
         <span>dev-made-it</span>
       </HoverLink>
     </CardComponent>
