@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Backpack, Lightbulb, Paintbrush } from 'lucide-vue-next'
+import { Backpack, Lightbulb, Paintbrush } from '@lucide/vue'
 import { useI18n } from '#imports'
 import ProjectCard from '../Cards/ProjectCard.vue'
 
